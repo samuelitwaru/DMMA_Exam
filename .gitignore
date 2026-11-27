@@ -1,0 +1,9 @@
+﻿# raw CSVs stay local; the repo ships the .csv.gz copies (pandas reads them directly)
+data/*.csv
+.ipynb_checkpoints/
+__pycache__/
+*.docx
+~$*
+# private working checklist, not part of the submission
+PLAN.md
+WORKLOG.md
