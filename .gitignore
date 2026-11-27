@@ -7,3 +7,5 @@ __pycache__/
 # private working checklist, not part of the submission
 PLAN.md
 WORKLOG.md
+# notebook source cells + build scripts (rebuild: python build/build_nb.py .)
+build/
